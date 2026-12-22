@@ -1,0 +1,21 @@
+--What is a package?
+A package is simply a folder that contains multiple related modules grouped together, along with a special file called __init__.py that tells Python this folder should be treated as a package.
+
+--What is Module?
+A module is simply a single Python file containing code, functions, or variables that you can reuse in another file. Instead of writing the same code over and over, you write it once in a module and import it wherever you need it.
+
+--Understanding __name__ in Python
+Every Python file has a built-in variable called __name__. Its value depends on how the file is being used:
+If you run the file directly, __name__ is automatically set to "__main__"
+If the file is imported into another file instead, __name__ is set to the module's actual file name.
+
+
+--Types of imports
+    - simple import
+    - import specific function
+    - import with an alias
+    - wildcard import
+    - by path resolution import
+    - relative import
+    - import from any package using dot
+    - dynamic import using importlib or __import__()
